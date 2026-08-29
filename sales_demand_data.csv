@@ -1,0 +1,11 @@
+ProductID,ProductName,Category,CurrentStock,AvgDailySales,LeadTimeDays,SafetyStock
+201,UltraWide Curved Monitor,Hardware,4,1.2,7,6
+202,Ergonomic Mesh Chair,Furniture,2,0.4,14,3
+203,Wireless Mechanical Keyboard,Peripherals,8,2.5,5,10
+204,USB-C Multiport Hub,Accessories,30,4.0,3,12
+205,4K Ultra HD Webcam,Hardware,6,1.0,6,4
+206,Smart LED Desk Lamp,Smart Home,14,1.5,8,5
+207,Noise-Canceling Headset,Peripherals,5,2.0,5,8
+208,External SSD 1TB,Storage,12,2.2,4,7
+209,Laptop Cooling Pad,Accessories,18,1.8,3,6
+210,Precision Gaming Mouse,Peripherals,3,3.1,6,9
